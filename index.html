@@ -11,20 +11,23 @@
 <main>
 <header><b>✦ KEIDAT</b> Minecraft Java · Paper 26.3</header>
 <div class="hero"><div>
-<small>v0.32.0　/　최신 테스트 버전</small>
+<small>v0.34.0　/　최신 테스트 버전</small>
 <h1>Mage</h1>
 <p>마법서에 9개 속성의 마법을 담고, 스태프로 전환해 나만의 콤보를 펼쳐 보세요.</p>
 <div class="buttons">
 <a href="./downloads/Mage.jar" download="Mage.jar">서버 플러그인 다운로드 <span>JAR ↓</span></a>
+<a href="./downloads/MageView.jar" download="MageView.jar">본인 로브 표시 · Fabric 26.3 클라이언트 <span>JAR ↓</span></a>
 <a href="./downloads/Mage-Pack.zip" download="Mage-Pack.zip">리소스팩 다운로드 <span>ZIP ↓</span></a>
 </div></div>
 <a href="./Mage-preview.png"><img class="art" src="./Mage-preview.png" alt="마법서와 스태프, 마법 아이콘과 마나바 미리보기"></a></div>
-<section><h2>v0.32.0에서 달라진 점</h2>
+<section><h2>v0.34.0에서 달라진 점</h2>
+<p>3인칭 스태프를 손잡이 중심에서 바깥쪽으로 19도 기울였습니다. 빙벽과 대지의 장벽은 전용 모델만 표시하며 기존 방어 범위를 유지합니다.</p><img src="./Mage-walls.png" alt="빙벽과 대지의 장벽 전용 모델">
+<p>본인 로브를 보려면 Minecraft 26.3 Fabric 프로필의 mods 폴더에 MageView.jar를 넣고 게임을 다시 시작하세요. 서버에는 Mage.jar만 설치합니다. 서버 팩을 수락하면 F5 앞·뒤 화면에서는 전신이, 1인칭에서는 화면에 보이는 팔에만 소매가 표시됩니다.</p>
 <p>소맷단과 같은 룬을 로브 밑단에 둘렀습니다. 시전 중에는 옷깃과 함께 밝아집니다.</p>
 <p>뒤통수에서 목으로 이어지는 곡선을 다듬었습니다. 위는 이전 후드, 아래는 새 후드입니다.</p><img src="./Mage-hood-compare.png" alt="후드 정면과 측면, 뒷면 비교">
 <p>전신 로브에 어깨 덧단, 넓은 소매, 겹친 옷깃과 발목까지 펼쳐지는 주름을 추가했습니다. 정면, 시전 중 사선, 후드를 내린 뒷면입니다.</p><img src="./Mage-fullrobe.png" alt="전신 로브의 입체 모델"> 
 <p>후드를 입체 모델로 바꾸고 옷깃과 등판, 옷자락을 두 겹으로 구성했습니다. 아래는 후드 모델의 정면, 시전 중 사선, 뒷면입니다.</p><img src="./Mage-hood.png" alt="입체 후드 모델"> 
-<p>후드와 옷깃에 작은 룬을 촘촘히 새겨 멀리서 보라색 띠처럼 보이게 했습니다. 검은 로브의 후드는 /mage hood, 표시 여부는 /mage robe로 전환합니다. 왼쪽부터 후드 내림과 올림 각각 평상시와 시전 중의 자수입니다. 다른 플레이어에게만 보입니다.</p><img src="./Mage-robe.png" alt="로브 정면 텍스처 4종">
+<p>후드와 옷깃에 작은 룬을 촘촘히 새겨 멀리서 보라색 띠처럼 보이게 했습니다. 검은 로브의 후드는 /mage hood, 표시 여부는 /mage robe로 전환합니다. 왼쪽부터 후드 내림과 올림 각각 평상시와 시전 중의 자수입니다. 본인 화면에는 MageView가 필요합니다.</p><img src="./Mage-robe.png" alt="로브 정면 텍스처 4종">
 <p>초승달의 열린 쪽이 몸을 향하도록 돌리고 그립과 마법서를 손에 가깝게 맞췄습니다. 1인칭 스태프를 줄이고 시전 중 마법진의 방향을 고정했습니다.</p><img src="./Mage-tools.png" alt="스태프 변경 전후와 마력석 세부 모습">
 <p>시전할 때 속성명이 마법진을 따라 그려집니다. 펼친 책에는 선택한 주문명이 새겨집니다. 마법 부여대의 은하 표준 문자(SGA)를 원형 띠에 맞게 직접 그렸습니다.</p>
 <p>마법서와 스태프 모두 마법진의 바깥 테두리부터 안쪽 문양까지 차례로 그려집니다. 즉발 주문의 판정 시점은 그대로입니다.</p><img style="max-width:100%" src="./Mage-trace.gif" alt="전방과 지면 마법진의 단계별 연출 예시">
@@ -36,7 +39,9 @@
 <li>서버 관리자는 Java 25로 실행하는 Paper 26.3 서버의 <code>plugins</code> 폴더에 <code>Mage.jar</code>를 넣고 서버를 다시 시작하세요.</li>
 <li>접속 시 Mage 리소스팩을 허용하세요. <code>/magepack</code>으로 다시 요청할 수 있습니다. 수동 설치 시 <code>Mage-Pack.zip</code>을 압축 해제하지 않고 마인크래프트 리소스팩 폴더에 넣은 뒤 활성화하세요.</li>
 <li>관리자가 게임에서 <code>/mage</code>를 입력하면 마법서가 지급됩니다. 서버 콘솔에서는 <code>mage give 플레이어이름</code>을 사용하세요. 게임에서 <code>/magestatus</code>로 활성화 상태와 권한을 확인할 수 있습니다. 마법서를 들고 Shift + 우클릭으로 관리 화면을 여세요.</li>
+<p><a download href="./downloads/archive/Mage-0.33.0.jar">v0.33.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.33.0.zip">v0.33.0 리소스팩</a></p>
 </ol></section>
+<p><a download href="./downloads/archive/Mage-0.32.0.jar">v0.32.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.32.0.zip">v0.32.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.31.0.jar">v0.31.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.31.0.zip">v0.31.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.30.0.jar">v0.30.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.30.0.zip">v0.30.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.29.0.jar">v0.29.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.29.0.zip">v0.29.0 리소스팩</a></p>
@@ -81,5 +86,5 @@
 <p><a download href="./downloads/archive/Mage-0.2.0.jar">v0.2.0 · 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.2.zip">v0.2.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.1.3.jar">v0.1.3 · 서버 팩 자동 요청</a></p>
 <p><a download href="./downloads/archive/Mage-0.1.1.jar">v0.1.1 · 리소스팩 수동 설치</a></p></details></section>
-<footer>KEIDAT · Mage v0.32.0 <a href="./downloads/SHA256SUMS.txt">파일 무결성 확인용 SHA-256</a></footer>
+<footer>KEIDAT · Mage v0.34.0 <a href="./downloads/SHA256SUMS.txt">파일 무결성 확인용 SHA-256</a></footer>
 </main></html>
