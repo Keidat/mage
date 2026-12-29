@@ -4,7 +4,7 @@ pack-url: 'https://keidat.github.io/mage/downloads/Mage-Pack.zip'
 pack-sha1: ''
 auto-request-pack: true
 pack-required: false
-pack-delay: 3.0
+pack-delay: 0.05
 mana-max: 1000
 mana-idle: 20
 mana-combat: 8

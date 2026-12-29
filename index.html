@@ -7,57 +7,59 @@
 <meta name="description" content="Minecraft Paper 26.3용 Mage 플러그인과 전용 리소스팩 다운로드 및 설치 안내">
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f6f4ff;background:radial-gradient(ellipse at 80% 20%,#222043,transparent 56%),#0d1022;font:16px/1.7 system-ui,sans-serif;word-break:keep-all}main{max-width:1060px;margin:auto;padding:0 5%}header,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-size:14px;color:#eacc95;border-bottom:1px solid #ffffff21}header b{letter-spacing:.22em}a{color:#8ee9ed;text-underline-offset:5px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:54px 0}h1{font:normal clamp(78px,10vw,124px)/1 Georgia,serif;letter-spacing:-.05em;margin:10px 0 22px}small{color:#edcf91;letter-spacing:.1em}p,ol{color:#c1c4dc}img{display:block;width:100%;border-radius:14px}.art{border:1px solid #eacc952e;box-shadow:0 12px 60px #07081c80}.buttons{display:grid;gap:12px;margin-top:28px}.buttons a{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f2d497;color:#17152e;padding:14px 18px;border-radius:9px;text-decoration:none;font-weight:750}.buttons a+a{background:#8be6e9}.buttons a:hover{filter:brightness(1.1)}span{font:13px monospace}section{border-top:1px solid #ffffff21;padding:24px 0}h2{font-size:21px;margin:0}ol{padding-left:22px}li{padding:4px 0}code{color:#a2ebec;background:#242641;padding:3px 6px;border-radius:4px;overflow-wrap:anywhere}summary{cursor:pointer;color:#edcf91}details img{margin-top:20px}footer{border-top:1px solid #ffffff21;border-bottom:0;gap:15px;flex-wrap:wrap}@media(max-width:740px){.hero{grid-template-columns:1fr;gap:32px;padding:32px 0}header{font-size:12px}.buttons a{padding:13px}span{font-size:12px}}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:30px}.optional{font-size:13px;color:#adb1cc}.optional a{color:inherit}footer{margin-top:14px}
 </style>
 <main>
 <header><b>✦ KEIDAT</b> Minecraft Java · Paper 26.3</header>
 <div class="hero"><div>
-<small>v0.34.0　/　최신 테스트 버전</small>
+<small>v0.35.1　/　최신 테스트 버전</small>
 <h1>Mage</h1>
 <p>마법서에 9개 속성의 마법을 담고, 스태프로 전환해 나만의 콤보를 펼쳐 보세요.</p>
 <div class="buttons">
 <a href="./downloads/Mage.jar" download="Mage.jar">서버 플러그인 다운로드 <span>JAR ↓</span></a>
-<a href="./downloads/MageView.jar" download="MageView.jar">본인 로브 표시 · Fabric 26.3 클라이언트 <span>JAR ↓</span></a>
 <a href="./downloads/Mage-Pack.zip" download="Mage-Pack.zip">리소스팩 다운로드 <span>ZIP ↓</span></a>
 </div></div>
 <a href="./Mage-preview.png"><img class="art" src="./Mage-preview.png" alt="마법서와 스태프, 마법 아이콘과 마나바 미리보기"></a></div>
-<section><h2>v0.34.0에서 달라진 점</h2>
-<p>3인칭 스태프를 손잡이 중심에서 바깥쪽으로 19도 기울였습니다. 빙벽과 대지의 장벽은 전용 모델만 표시하며 기존 방어 범위를 유지합니다.</p><img src="./Mage-walls.png" alt="빙벽과 대지의 장벽 전용 모델">
-<p>본인 로브를 보려면 Minecraft 26.3 Fabric 프로필의 mods 폴더에 MageView.jar를 넣고 게임을 다시 시작하세요. 서버에는 Mage.jar만 설치합니다. 서버 팩을 수락하면 F5 앞·뒤 화면에서는 전신이, 1인칭에서는 화면에 보이는 팔에만 소매가 표시됩니다.</p>
-<p>소맷단과 같은 룬을 로브 밑단에 둘렀습니다. 시전 중에는 옷깃과 함께 밝아집니다.</p>
-<p>뒤통수에서 목으로 이어지는 곡선을 다듬었습니다. 위는 이전 후드, 아래는 새 후드입니다.</p><img src="./Mage-hood-compare.png" alt="후드 정면과 측면, 뒷면 비교">
-<p>전신 로브에 어깨 덧단, 넓은 소매, 겹친 옷깃과 발목까지 펼쳐지는 주름을 추가했습니다. 정면, 시전 중 사선, 후드를 내린 뒷면입니다.</p><img src="./Mage-fullrobe.png" alt="전신 로브의 입체 모델"> 
-<p>후드를 입체 모델로 바꾸고 옷깃과 등판, 옷자락을 두 겹으로 구성했습니다. 아래는 후드 모델의 정면, 시전 중 사선, 뒷면입니다.</p><img src="./Mage-hood.png" alt="입체 후드 모델"> 
-<p>후드와 옷깃에 작은 룬을 촘촘히 새겨 멀리서 보라색 띠처럼 보이게 했습니다. 검은 로브의 후드는 /mage hood, 표시 여부는 /mage robe로 전환합니다. 왼쪽부터 후드 내림과 올림 각각 평상시와 시전 중의 자수입니다. 본인 화면에는 MageView가 필요합니다.</p><img src="./Mage-robe.png" alt="로브 정면 텍스처 4종">
-<p>초승달의 열린 쪽이 몸을 향하도록 돌리고 그립과 마법서를 손에 가깝게 맞췄습니다. 1인칭 스태프를 줄이고 시전 중 마법진의 방향을 고정했습니다.</p><img src="./Mage-tools.png" alt="스태프 변경 전후와 마력석 세부 모습">
-<p>시전할 때 속성명이 마법진을 따라 그려집니다. 펼친 책에는 선택한 주문명이 새겨집니다. 마법 부여대의 은하 표준 문자(SGA)를 원형 띠에 맞게 직접 그렸습니다.</p>
-<p>마법서와 스태프 모두 마법진의 바깥 테두리부터 안쪽 문양까지 차례로 그려집니다. 즉발 주문의 판정 시점은 그대로입니다.</p><img style="max-width:100%" src="./Mage-trace.gif" alt="전방과 지면 마법진의 단계별 연출 예시">
-<p><a href="./combos.html">콤보 도감 열기 ↗</a>　<a download href="./downloads/Mage-combos.csv">전체 조합 CSV</a></p><img src="./Mage-combos.png" alt="증발, 소화, 급속결빙, 전도, 쇄빙, 화염 회오리, 진창, 해빙, 냉각">
-<section><details open><summary>마법진 룬 문자 비교 · 위는 이전 버전, 아래는 새 버전</summary><img src="./Mage-glow.png" alt="화염, 냉기, 비전, 물 마법진의 룬 문자 비교"></details></section>
-<p>플레이어는 <code>/mage settings</code>에서 HUD를 고르고, 관리자는 <code>/mage config</code>에서 각 마법의 마나와 쿨타임을 직접 입력할 수 있습니다.</p>
-<a href="./downloads/README.txt">전체 사용 설명서</a>　<a href="./downloads/config.yml">기본 설정 파일</a></section>
+<section class="tools"><div><h2>마법서 · 주문과 콤보</h2>
+<p><code>Shift + 우클릭</code>으로 관리 화면을 열고 화염 속성에서 파이어볼을 선택하세요. 화면을 닫고 목표를 향해 <strong>좌클릭</strong>하면 바로 발사됩니다.</p>
+<p>워터 볼트와 라이트닝을 차례로 등록하면 한 번의 시전으로 물과 전격을 이어 쓸 수 있습니다.</p></div>
+<div><h2>스태프 · 이동과 전투</h2>
+<p>마법서에 주문을 등록한 뒤 <code>F</code>로 스태프로 바꾸고 <code>Shift + 우클릭</code>으로 전투 모드를 켜세요.</p>
+<p>숫자키나 휠로 주문을 선택합니다. <strong>좌클릭</strong>은 근접 공격, <strong>우클릭</strong>은 마법 시전입니다.</p></div></section>
 <section><h2>설치 방법</h2><ol>
 <li>서버 관리자는 Java 25로 실행하는 Paper 26.3 서버의 <code>plugins</code> 폴더에 <code>Mage.jar</code>를 넣고 서버를 다시 시작하세요.</li>
 <li>접속 시 Mage 리소스팩을 허용하세요. <code>/magepack</code>으로 다시 요청할 수 있습니다. 수동 설치 시 <code>Mage-Pack.zip</code>을 압축 해제하지 않고 마인크래프트 리소스팩 폴더에 넣은 뒤 활성화하세요.</li>
 <li>관리자가 게임에서 <code>/mage</code>를 입력하면 마법서가 지급됩니다. 서버 콘솔에서는 <code>mage give 플레이어이름</code>을 사용하세요. 게임에서 <code>/magestatus</code>로 활성화 상태와 권한을 확인할 수 있습니다. 마법서를 들고 Shift + 우클릭으로 관리 화면을 여세요.</li>
-<p><a download href="./downloads/archive/Mage-0.33.0.jar">v0.33.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.33.0.zip">v0.33.0 리소스팩</a></p>
 </ol></section>
+<section><h2>주문 조합과 전투 설정</h2>
+<p><a href="./combos.html">콤보 도감 열기 ↗</a>　<a download href="./downloads/Mage-combos.csv">전체 조합 CSV</a></p>
+<p>플레이어는 <code>/mage settings</code>에서 HUD를 고르고, 관리자는 <code>/mage config</code>에서 각 마법의 마나와 쿨타임을 직접 입력할 수 있습니다.</p>
+<a href="./downloads/README.txt">전체 사용 설명서</a>　<a href="./downloads/config.yml">기본 설정 파일</a></section>
+<section><h2>v0.35.1에서 달라진 점</h2>
+<p>새 설치에서는 접속 1틱 뒤에 팩을 요청합니다. 기존 서버는 관리자가 /mage config set pack-delay 0.05 를 실행하면 됩니다. Mage-Pack.zip을 resourcepacks 폴더에 넣고 게임에서 활성화한 뒤 /mage pack local 을 입력하면 다음 접속부터 같은 팩의 자동 요청을 건너뜁니다. 팩이 바뀌면 자동 요청으로 돌아갑니다. 서버가 적용을 강제하면 건너뛸 수 없습니다. 다른 PC에서 접속하거나 직접 설치한 팩을 끄면 /mage pack auto 로 복원하고 /mage pack 으로 즉시 요청하세요.</p>
+</section>
+<section><details><summary>오른손의 펼친 마법서와 왼손의 닫힌 마법서</summary><img src="./Mage-grimoire.png" alt="펼친 마법서의 마법진과 닫힌 표지"><p>마법서를 들고 Shift + F로 보조 손에 옮기세요. F 단독은 기존 폼 전환입니다.</p></details></section>
+<section><details><summary>마법서의 주문별 문양 41종</summary><img loading="lazy" src="./Mage-sigils.png" alt="속성별 마법 36종, 아타락시아, 콤보 문양"></details></section>
+<section><details><summary>37개 마법 모델과 10종 마법진</summary><img loading="lazy" src="./Mage-spells.png" alt="속성별 기본, 강화, 궁극기와 아타락시아"></details></section>
+<section><details><summary>모델과 속성별 마법진 미리보기</summary><img loading="lazy" src="./Mage-models.png" alt="속성별 마법진, 패시브 아이콘, 마력 해방 외형"></details></section>
+<section><details><summary>마법진 룬 문자 비교 · 위는 이전 버전, 아래는 새 버전</summary><img src="./Mage-glow.png" alt="화염, 냉기, 비전, 물 마법진의 룬 문자 비교"></details></section>
+<section><details><summary>이전 버전 다운로드</summary>
+<p><a download href="./downloads/archive/Mage-0.35.0.jar">v0.35.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.35.0.zip">v0.35.0 리소스팩</a></p>
+<p><a download href="./downloads/archive/Mage-0.34.1.jar">v0.34.1 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.34.1.zip">v0.34.1 리소스팩</a></p>
+<p><a download href="./downloads/archive/Mage-0.34.0.jar">v0.34.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.34.0.zip">v0.34.0 리소스팩</a></p>
+<p><a download href="./downloads/archive/Mage-0.33.0.jar">v0.33.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.33.0.zip">v0.33.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.32.0.jar">v0.32.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.32.0.zip">v0.32.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.31.0.jar">v0.31.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.31.0.zip">v0.31.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.30.0.jar">v0.30.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.30.0.zip">v0.30.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.29.0.jar">v0.29.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.29.0.zip">v0.29.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.27.1.jar">v0.27.1 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.27.1.zip">v0.27.1 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.28.0.jar">v0.28.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.28.0.zip">v0.28.0 리소스팩</a></p>
-<section><details open><summary>오른손의 펼친 마법서와 왼손의 닫힌 마법서</summary><img src="./Mage-grimoire.png" alt="펼친 마법서의 마법진과 닫힌 표지"><p>마법서를 들고 Shift + F로 보조 손에 옮기세요. F 단독은 기존 폼 전환입니다.</p></details></section>
 <p><a download href="./downloads/archive/Mage-0.27.0.jar">v0.27.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.27.0.zip">v0.27.0 리소스팩</a></p>
-<section><details><summary>마법서의 주문별 문양 41종</summary><img loading="lazy" src="./Mage-sigils.png" alt="속성별 마법 36종, 아타락시아, 콤보 문양"></details></section>
 <p><a download href="./downloads/archive/Mage-0.26.0.jar">v0.26.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.26.0.zip">v0.26.0 리소스팩</a></p>
-<section><details open><summary>37개 마법 모델과 10종 마법진</summary><img loading="lazy" src="./Mage-spells.png" alt="속성별 기본, 강화, 궁극기와 아타락시아"></details></section>
 <p><a download href="./downloads/archive/Mage-0.25.0.jar">v0.25.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.25.0.zip">v0.25.0 리소스팩</a></p>
-<section><details><summary>모델과 속성별 마법진 미리보기</summary><img loading="lazy" src="./Mage-models.png" alt="속성별 마법진, 패시브 아이콘, 마력 해방 외형"></details></section>
 <p><a download href="./downloads/archive/Mage-0.24.2.jar">v0.24.2 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.24.2.zip">v0.24.2 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.24.1.jar">v0.24.1 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.24.1.zip">v0.24.1 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.24.0.jar">v0.24.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.24.0.zip">v0.24.0 리소스팩</a></p>
-<section><details><summary>이전 버전 다운로드</summary>
 <p><a download href="./downloads/archive/Mage-0.23.0.jar">v0.23.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.23.0.zip">v0.23.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.22.0.jar">v0.22.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.22.0.zip">v0.22.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.21.0.jar">v0.21.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.21.0.zip">v0.21.0 리소스팩</a></p>
@@ -71,7 +73,6 @@
 <p><a download href="./downloads/archive/Mage-0.13.0.jar">v0.13.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.13.0.zip">v0.13.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.12.0.jar">v0.12.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.12.0.zip">v0.12.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.11.0.jar">v0.11.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.12.0.zip">v0.11.0 공용 리소스팩</a></p>
-<p>이전 버전은 당시 팩을 수동 설치하세요. 교체 전 서버를 끄고 설정과 플레이어 데이터를 백업하세요. Mage JAR은 하나만 설치하세요.</p>
 <p><a download href="./downloads/archive/Mage-0.10.0.jar">v0.10.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.12.0.zip">v0.10.0 공용 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.9.1.jar">v0.9.1 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.9.1.zip">v0.9.1 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.9.0.jar">v0.9.0 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.9.1.zip">v0.9.0 공용 리소스팩</a></p>
@@ -86,5 +87,6 @@
 <p><a download href="./downloads/archive/Mage-0.2.0.jar">v0.2.0 · 플러그인</a>　<a download href="./downloads/archive/Mage-Pack-0.2.zip">v0.2.0 리소스팩</a></p>
 <p><a download href="./downloads/archive/Mage-0.1.3.jar">v0.1.3 · 서버 팩 자동 요청</a></p>
 <p><a download href="./downloads/archive/Mage-0.1.1.jar">v0.1.1 · 리소스팩 수동 설치</a></p></details></section>
-<footer>KEIDAT · Mage v0.34.0 <a href="./downloads/SHA256SUMS.txt">파일 무결성 확인용 SHA-256</a></footer>
+<aside class="optional">선택 사항 · 넘버패드 단축키 및 본인 로브 표시용 <a download href="./downloads/MageView.jar">MageView.jar</a> · Fabric 26.3</aside>
+<footer>KEIDAT · Mage v0.35.1 <a href="./downloads/SHA256SUMS.txt">파일 무결성 확인용 SHA-256</a></footer>
 </main></html>
